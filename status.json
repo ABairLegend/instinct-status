@@ -1,6 +1,6 @@
 {
-  "disabled": true,
-  "message": "النسخة دي اتقفلت مؤقتًا لحد ما أظبط مشكلة أمنية. كلمني على واتساب لو محتاج حاجة.",
+  "disabled": false,
+  "message": "",
   "latestVersion": "1.0.0",
   "downloadUrl": ""
 }
